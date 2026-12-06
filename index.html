@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skills · Luciana Dorrey</title>
+<meta name="description" content="Skills para Claude hechas por Luciana Dorrey. Se descargan y se guardan en tu cuenta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#fff;--ink:#000;--mute:#6f6f6f;--line:#e6e6e6;--panel:#f4f4f4;--sans:"Host Grotesk",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:400 18px/1.45 var(--sans);-webkit-font-smoothing:antialiased;padding:0 24px 96px}
+.wrap{max-width:980px;margin:0 auto}
+header{padding:96px 0 48px}
+h1{font-weight:500;font-size:clamp(44px,9vw,112px);line-height:.94;letter-spacing:-.05em;margin:0}
+.lede{margin:28px 0 0;max-width:52ch;font-size:clamp(18px,2vw,22px);line-height:1.35}
+.path{font:500 14px var(--mono);color:var(--mute);margin:0 0 20px}
+.skill{border-top:1px solid var(--line);padding:36px 0;display:grid;grid-template-columns:1fr auto;gap:16px 32px;align-items:start}
+.skill:last-child{border-bottom:1px solid var(--line)}
+.skill h2{font-weight:500;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0}
+.skill .name{font:500 14px var(--mono);color:var(--mute);margin:10px 0 0}
+.skill p{margin:14px 0 0;max-width:60ch}
+.skill ul{margin:14px 0 0;padding-left:20px;max-width:60ch}
+.skill li{margin-bottom:6px}
+.acts{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.pill{display:inline-flex;align-items:center;min-height:44px;border-radius:999px;padding:12px 20px;font:600 16px var(--sans);text-decoration:none;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);white-space:nowrap}
+.pill.line{background:var(--bg);color:var(--ink)}
+.pill:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.meta{font:400 13px var(--mono);color:var(--mute)}
+.how{margin-top:72px;max-width:62ch}
+.how h2{font-weight:500;font-size:28px;letter-spacing:-.02em;margin:0 0 12px}
+.how ol{padding-left:22px;margin:0}
+.how li{margin-bottom:8px}
+.empty{border:1.5px dashed var(--line);border-radius:22px;padding:40px;color:var(--mute);max-width:60ch}
+footer{margin-top:96px;border-top:1px solid var(--line);padding-top:24px;color:var(--mute);font-size:15px}
+@media (max-width:720px){body{padding:0 16px 72px}header{padding-top:64px}.skill{grid-template-columns:1fr}.acts{align-items:flex-start;flex-direction:row;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="path">lucianadorrey.com/skills</p>
+    <h1>Skills</h1>
+    <p class="lede">Skills para Claude que armo y uso en mi trabajo. Cada una le enseña a Claude una forma de hacer algo. Se descargan y se guardan en tu cuenta.</p>
+  </header>
+  <section id="lista" aria-live="polite"></section>
+  <section class="how">
+    <h2>Cómo se instala</h2>
+    <ol>
+      <li>Descargá el archivo <span class="meta">.skill</span>.</li>
+      <li>En Claude, abrí tus skills y elegí subir una skill.</li>
+      <li>Subí el archivo. Desde ahí, Claude la usa cuando hace falta.</li>
+    </ol>
+  </section>
+  <footer>Luciana Dorrey · Buenos Aires</footer>
+</main>
+<script>
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url = u => /^(https:\/\/|skills\/)[^\s"']+$/.test(u || '') ? u : '';
+fetch('skills.json', {cache: 'no-store'}).then(r => r.json()).catch(() => []).then(list => {
+  const el = document.getElementById('lista');
+  if (!Array.isArray(list) || !list.length) { el.innerHTML = '<p class="empty">La primera skill está por subir.</p>'; return; }
+  el.innerHTML = list.map(s => `<article class="skill">
+    <div>
+      <h2>${esc(s.titulo || s.nombre)}</h2>
+      <p class="name">${esc(s.nombre || '')}${s.fecha ? ' · ' + esc(s.fecha) : ''}</p>
+      ${s.resumen ? `<p>${esc(s.resumen)}</p>` : ''}
+      ${Array.isArray(s.hace) && s.hace.length ? `<ul>${s.hace.map(h => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
+    </div>
+    <div class="acts">
+      ${url(s.archivo) ? `<a class="pill" href="${esc(url(s.archivo))}" download>Descargar</a>` : ''}
+      ${url(s.video) ? `<a class="pill line" href="${esc(url(s.video))}" rel="noopener">Ver el video</a>` : ''}
+    </div>
+  </article>`).join('');
+});
+</script>
+</body>
+</html>

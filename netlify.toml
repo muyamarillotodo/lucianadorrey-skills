@@ -1,0 +1,9 @@
+# Sitio estático: se publica la carpeta tal cual, sin compilar.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*.skill"
+  [headers.values]
+    Content-Type = "application/zip"
+    Content-Disposition = "attachment"
