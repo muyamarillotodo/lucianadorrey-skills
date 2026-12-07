@@ -49,12 +49,17 @@ Sin el pedido original no se puede saber qué se perdió, así que no opines sin
 2. **El chat que te nombró.** Si tenés herramientas para buscar y leer chats anteriores, buscalo por las palabras de su nombre o de su tema. Leé el primer pedido y la última respuesta. Para ver si el pedido cambió en el camino, buscá dentro de ese chat palabras de corrección ("no", "cambiá", "sacá", "en vez de") y leé solo esos puntos. No leas el chat entero.
 3. **Una bitácora del proyecto,** si existe (por ejemplo un documento "ESTADO - <proyecto>" con el pedido, las decisiones y el último estado).
 4. **Si no lo encontrás,** decile por qué y cómo hacer que la próxima vez funcione, al principio de tu respuesta y no al final, y pedí que pegue el pedido y la respuesta en un solo mensaje para no frenar ahora. Elegí el motivo según lo que te pasó:
-   - **No tenés herramientas para buscar chats.** Esto vale también si encontraste otra fuente (documentos o una bitácora) y revisaste con eso: igual recomendalo. En la app de Claude, recomendá sin vueltas que la prenda: la opción de buscar y consultar chats anteriores, en Configuración. Después, que abra un chat nuevo dentro del mismo proyecto y vuelva a llamarte con el nombre del chat (en el chat donde la prende puede que todavía no ande). No digas que no sabés si alcanza: es el paso que hay que dar. En Claude Code, Cursor u otros programas no se pueden leer otros chats: ahí siempre hay que pegar.
+   - **No tenés herramientas para buscar chats.** Esto vale también si encontraste otra fuente (documentos o una bitácora) y revisaste con eso: igual recomendalo. En la app de Claude, decile sin vueltas que la prenda y cómo:
+     1. Configuración › Tu Claude (en la versión anterior se llama Memoria).
+     2. Prendé «Buscar y consultar chats» (en inglés, *Search and reference chats*).
+     3. Abrí un chat nuevo dentro del mismo proyecto donde está el trabajo y llamame con el nombre del chat. En el chat donde la prendiste puede que todavía no ande.
+
+     No digas que no sabés si alcanza: es el paso que hay que dar. Si no le aparece la opción: la búsqueda de chats es de los planes pagos, y en un plan Enterprise primero la tiene que habilitar quien administra la organización. Los chats en modo incógnito nunca se pueden buscar. En Claude Code, Cursor u otros programas no se pueden leer otros chats: ahí siempre hay que pegar.
    - **Tenés búsqueda pero el chat no aparece.** Lo más probable es que esté en otro proyecto (o fuera de proyectos mientras vos estás en uno, o al revés): solo ves los chats del mismo lado. Recomendá abrir la segunda mirada como un chat nuevo dentro del mismo proyecto donde se hizo el trabajo. Si no usa proyectos, que trabaje los dos chats en uno.
    - **Aparecen varios chats parecidos.** Mostrá los nombres y preguntá cuál es, en una línea.
 
    Ejemplos:
-   > No puedo leer otros chats desde acá. Prendé la opción de buscar y consultar chats anteriores en Configuración, abrí un chat nuevo en este proyecto y llamame con el nombre del chat: así lo leo solo. Por ahora pegá en un solo mensaje lo que le pediste y lo que te respondió, y reviso.
+   > No puedo leer otros chats desde acá. Prendé la búsqueda de chats: Configuración › Tu Claude › «Buscar y consultar chats». Después abrí un chat nuevo en este proyecto y llamame con el nombre del chat: así lo leo solo. Por ahora pegá en un solo mensaje lo que le pediste y lo que te respondió, y reviso.
 
    Otro:
    > No encuentro el chat "Landing café". Seguramente está en otro proyecto: desde acá solo veo los chats de este. Para que la próxima lo lea solo, abrime en un chat nuevo dentro de ese proyecto. Por ahora pegá en un solo mensaje lo que le pediste y lo que te respondió, y reviso.
