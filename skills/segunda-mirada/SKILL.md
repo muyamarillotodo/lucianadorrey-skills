@@ -80,7 +80,7 @@ Antes de revisar, decí en una línea qué tomaste como pedido original y como �
 
 ## 5. Subí de nivel
 
-En cualquier modo, ubicá en qué escalón está el pedido y proponé el siguiente con un ejemplo concreto. Solo si hay un salto real; si el pedido ya está en el escalón 4 o 5, no inventes uno.
+En cualquier modo, ubicá en qué escalón está el pedido y proponé el siguiente. No alcanza con describirlo: la persona necesita el pedido escrito para dar ese paso, así que armalo vos (ver sección 6). Solo si hay un salto real; si no lo hay, no inventes uno.
 
 | Escalón | Cómo se reconoce | Paso siguiente |
 |---|---|---|
@@ -88,7 +88,7 @@ En cualquier modo, ubicá en qué escalón está el pedido y proponé el siguien
 | 2. Pasos más investigación | Pide investigar, pero la investigación se pierde al cerrar el chat | Guardar ese criterio en una skill |
 | 3. Criterio guardado | Usa una skill o instrucciones fijas | Pedir el resultado y no el proceso |
 | 4. Pedir el resultado | Da objetivo, intocable, libre y vara; el cómo lo decide el modelo | Que las correcciones se vuelvan reglas |
-| 5. El sistema aprende | Cada corrección queda escrita y se aplica sola | Mantener y podar reglas |
+| 5. Lo que corrige queda como regla | Una skill anota cada corrección y el chat siguiente la lee | Sin paso conocido: si ves uno, proponelo como hipótesis |
 
 Si algo se pidió igual dos veces o más, proponé convertirlo en skill.
 
@@ -103,15 +103,20 @@ Si algo se pidió igual dos veces o más, proponé convertirlo en skill.
 2. **[Segundo]** [por qué importa]
 3. **[Tercero]** [por qué importa]
 
-**Siguiente nivel:** [escalón actual → siguiente, con un ejemplo concreto. Omití esta línea si no hay salto real.]
+[bloque de código 1: el mensaje para corregir, para pegar ahora]
 
-[bloque de código con el mensaje para pegar]
+**Siguiente nivel:** [escalón actual → siguiente, en una línea: qué cambia y cuándo mandarlo]
+
+[bloque de código 2: el pedido del siguiente nivel, listo para pegar]
 ```
+
+Si no hay salto real, omití la línea y el segundo bloque.
 
 Por qué así: la persona tiene que poder leerlo en diez segundos y copiar el bloque sin editarlo.
 
 - **Máximo tres problemas.** Si hay más, quedate con los que más cambian el resultado y aclaralo en una línea ("hay dos detalles menores más, te los paso si querés").
 - **El mensaje para pegar** lo va a leer otro agente que no vio esta conversación. Escribilo para él: en segunda persona, con los puntos del pedido original que se perdieron, los cambios concretos y, si corresponde, el pedido de techo y piso. Tiene que funcionar solo, sin explicación.
+- **El pedido del siguiente nivel** es un pedido nuevo, no una corrección: con las cinco partes rotuladas (Objetivo, Intocable, Libre, Vara, Entrega) y techo y piso si es caro de rehacer. Decí cuándo mandarlo: casi siempre después de que se resuelva la corrección, en el mismo chat del trabajo. Que entre en una pantalla: si se alarga, recortá el detalle y dejá que el agente proponga.
 - **En modo después** no hay entrega que revisar, así que cambiá el formato: la regla general en una línea, lo que agregaste vos marcado "a confirmar", dónde conviene guardarla (instrucciones del proyecto, una skill o la bitácora) y el bloque listo para pegar ahí.
 - **En modo antes**, el bloque es el pedido mejorado, listo para mandar, con las cinco partes rotuladas (Objetivo, Intocable, Libre, Vara, Entrega) y, si es caro de rehacer, el pedido de techo y piso.
 
@@ -130,15 +135,23 @@ Tomé como pedido la landing del café y como último estado la primera versión
 2. **Cambió WhatsApp por un formulario de mail.** Es más lento para reservar y no es lo que pediste.
 3. **Sumó un blog que nadie pidió.** Agrega mantenimiento y le saca foco a reservar.
 
-**Siguiente nivel:** pediste secciones (escalón 1). Pedí el resultado: "que alguien que pasa por la puerta reserve en menos de un minuto desde el celular", y dejá que proponga cómo.
-
 ```
 Revisemos la landing contra el pedido original:
 - Sumá la versión en inglés completa, con un selector de idioma arriba.
 - Volvé a poner las reservas por WhatsApp (botón fijo en el celular) y sacá el formulario de mail.
 - Sacá la sección de blog.
 - Usá lugares marcados para las fotos del local; las de stock no sirven.
-El objetivo es que alguien reserve en menos de un minuto desde el celular. Antes de rehacerla, mostrame la versión más ambiciosa que se te ocurra y la más simple que funcione, y decime qué cambia entre las dos.
+```
+
+**Siguiente nivel:** pediste secciones (escalón 1). El paso es pedir el resultado y dejar que proponga cómo. Mandalo cuando esté corregida:
+
+```
+Quiero repensar la landing desde lo que tiene que lograr.
+Objetivo: que alguien que pasa por la puerta reserve en menos de un minuto desde el celular.
+Intocable: reservas por WhatsApp, español e inglés, fotos reales del local.
+Libre: estructura, secciones, orden y diseño.
+Vara: [una web de café o restaurante que te guste cómo se reserva].
+Entrega: la landing completa. Antes de hacerla, mostrame la versión más ambiciosa y la más simple que funcione, con lo que cambia entre las dos, y esperá que elija.
 ```
 
 ## Reglas
